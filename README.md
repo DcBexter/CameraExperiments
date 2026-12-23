@@ -1,5 +1,6 @@
 
-# Camera Experiments in C#
+<h1 align="center"><img src="assets/logo.png" alt="Camera Experiments in C#" width="800"></h1>
+
 📹 C# Functionality for connecting to various\* Wildlife / Security Cameras and downloading their recording files.
 
 \*Can currently to **Ceyomur** cameras, including the **Ceyomur CY95 Solar 4K Trail Camera**, or any device housing a **Toshiba FlashAir** SD Card. 
