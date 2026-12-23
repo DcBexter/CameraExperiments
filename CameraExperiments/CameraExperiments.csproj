@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
     
     <!-- change per target for InTheHand.BluetoothLE version -->
     <!--<TargetFramework>net6.0</TargetFramework>-->
